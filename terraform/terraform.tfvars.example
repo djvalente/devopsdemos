@@ -1,0 +1,13 @@
+cloud_profile  = "cloud"
+onprem_profile = "onprem"
+cloud_region   = "us-east-1"
+onprem_region  = "us-east-1"
+cloud_vpc_cidr  = "10.0.0.0/16"
+onprem_vpc_cidr = "10.1.0.0/16"
+instance_type  = "t3.small"
+
+# Generate with: openssl rand -hex 32
+k3s_token = "CHANGE_ME"
+
+# Your public IP for SSH and Grafana access
+admin_cidr = "1.2.3.4/32"
